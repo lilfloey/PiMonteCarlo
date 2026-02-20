@@ -28,7 +28,7 @@ class Program {
             string line = $"{n},{pi},{diff},{sec},{sec/n}\n";
             File.AppendAllText(file, line);
             
-            Console.WriteLine($"N: {n:N0} | Pi: {pi:F6} | Time: {sec:F2}s");
+            Console.WriteLine($"N: {n:N0} | Pi: {pi:F6} | Time: {sec:F2}sec");
         }
     }
 }
