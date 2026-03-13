@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PiMonteCarlo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e064ff5fe5ec0f4dbe7337ca7e4284c976852afa")]
 [assembly: System.Reflection.AssemblyProductAttribute("PiMonteCarlo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PiMonteCarlo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

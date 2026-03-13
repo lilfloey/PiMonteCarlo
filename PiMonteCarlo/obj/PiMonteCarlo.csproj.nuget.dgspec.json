@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/lidiiakuchma/Desktop/PiMonteCarlo/PiMonteCarlo.csproj": {}
+    "/Users/lidiiakuchma/Desktop/uni/2.2/трспо/PiMonteCarlo/PiMonteCarlo/PiMonteCarlo.csproj": {}
   },
   "projects": {
-    "/Users/lidiiakuchma/Desktop/PiMonteCarlo/PiMonteCarlo.csproj": {
+    "/Users/lidiiakuchma/Desktop/uni/2.2/трспо/PiMonteCarlo/PiMonteCarlo/PiMonteCarlo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/lidiiakuchma/Desktop/PiMonteCarlo/PiMonteCarlo.csproj",
+        "projectUniqueName": "/Users/lidiiakuchma/Desktop/uni/2.2/трспо/PiMonteCarlo/PiMonteCarlo/PiMonteCarlo.csproj",
         "projectName": "PiMonteCarlo",
-        "projectPath": "/Users/lidiiakuchma/Desktop/PiMonteCarlo/PiMonteCarlo.csproj",
+        "projectPath": "/Users/lidiiakuchma/Desktop/uni/2.2/трспо/PiMonteCarlo/PiMonteCarlo/PiMonteCarlo.csproj",
         "packagesPath": "/Users/lidiiakuchma/.nuget/packages/",
-        "outputPath": "/Users/lidiiakuchma/Desktop/PiMonteCarlo/obj/",
+        "outputPath": "/Users/lidiiakuchma/Desktop/uni/2.2/трспо/PiMonteCarlo/PiMonteCarlo/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/lidiiakuchma/.nuget/NuGet/NuGet.Config"
